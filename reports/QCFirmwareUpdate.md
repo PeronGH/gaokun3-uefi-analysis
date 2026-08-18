@@ -3,8 +3,9 @@
 ## 1. Summary
 
 `QCFirmwareUpdate.exe` is **Qualcomm's Windows UEFI capsule staging tool** for the
-Gaokun 8CX (Snapdragon 8cx) BIOS update. It does **not** write to SPI flash directly
-and it does **not** use the kernel driver `SysStateDriver.sys`. Its only job is to
+Huawei MateBook E Go (Snapdragon 8cx Gen 3, SC8280XP) BIOS update. It does **not**
+write to SPI flash directly and it does **not** use the kernel driver
+`SysStateDriver.sys`. Its only job is to
 validate a firmware payload as a UEFI FMP (Firmware Management Protocol) capsule,
 copy it onto the EFI System Partition (ESP), and let the platform firmware apply it
 on the next boot.
@@ -219,7 +220,7 @@ Observations:
 - Confirms the **same mechanism** found statically: stage capsule → reboot → UEFI
   applies it. No direct SPI flash from Windows.
 - The doc's flow uses a **directory of `.efi` payloads** (`-SrcDir` / positional path)
-  from WinPE; the Gaokun package instead feeds a single renamed `.bin` FMP capsule
+  from WinPE; the MateBook E Go package instead feeds a single renamed `.bin` FMP capsule
   (`-SrcFile`). Both modes are supported by the tool.
 - Establishes this is a **WinPE-booted, manufacturer-field update path**, separate
   from the in-Windows flow `install.cmd` automates.

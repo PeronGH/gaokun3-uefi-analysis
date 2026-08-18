@@ -3,8 +3,9 @@
 ## 1. Summary
 
 `GKQ83216.bin` (renamed `GKQ83.bin` by `install.cmd`) is a **signed UEFI FMP capsule**
-containing the **complete Snapdragon 8cx Gen 3 firmware stack** for Huawei's "Gaokun"
-board (Qualcomm codename **MakenaWP**, "Gen 3"). It is *not* a `.efi` executable — it
+containing the **complete firmware stack** of the **Huawei MateBook E Go**
+(Snapdragon 8cx Gen 3 / SC8280XP, Qualcomm codename **Makena**, Huawei board
+**"Gaokun"**). It is *not* a `.efi` executable — it
 is a capsule wrapping a Firmware Volume that wraps 7 firmware images, the largest of
 which decompresses to the 16 MB UEFI DXE firmware (177 modules).
 

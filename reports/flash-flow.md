@@ -2,7 +2,8 @@
 
 ## 1. Purpose
 
-Documents how the Gaokun 8CX (Snapdragon 8cx Gen 3) BIOS update package works end to
+Documents how the **Huawei MateBook E Go** (Snapdragon 8cx Gen 3 / SC8280XP)
+BIOS update package works end to
 end: what runs, in what order, and what actually applies the firmware.
 
 ## 2. Entry point: `install.cmd`

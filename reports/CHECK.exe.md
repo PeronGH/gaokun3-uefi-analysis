@@ -23,7 +23,7 @@ Firmware Update Program", `requireAdministrator`.
 - Reads current BIOS version from registry `HARDWARE\DESCRIPTION\System\BIOS\` and
   SMBIOS (`GetSystemFirmwareTable` → `SMBiosData`, WMI `MSSMBios_RawSMBiosTables`).
 - Enforces `versionCode >= 110` for board codenames **wrightb / kelvinc / machc**
-  (Snapdragon 8cx boards); otherwise "BiosVersion is invalided".
+  (Qualcomm 8cx-family board codenames); otherwise "BiosVersion is invalided".
 
 ### 2.2 BitLocker
 - WMI: `SELECT * FROM Win32_EncryptableVolume` in
@@ -54,5 +54,5 @@ Firmware Update Program", `requireAdministrator`.
 `CHECK.exe` represents a **different, parallel** capsule path from the one
 `install.cmd` uses. It references Intel `ME_FW.bin` and x86-64 EFI files, which do not
 match this ARM64 product — so it is likely shared/legacy Windows-PC tooling bundled
-alongside. The authoritative path for this Gaokun 8CX update is
+alongside. The authoritative path for this MateBook E Go update is
 `install.cmd` → `SysStateDriver` + `QCFirmwareUpdate.exe` (see `flash-flow.md`).
