@@ -1,4 +1,4 @@
-# bios-analysis
+# Gaokun 3 UEFI Analysis
 
 Static analysis of the BIOS update package for the **Huawei MateBook E Go**
 (Snapdragon 8cx Gen 3 / SC8280XP, Qualcomm codename "Makena", Huawei board
