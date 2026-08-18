@@ -1,0 +1,5 @@
+# Analyzed firmware/Windows binaries — kept locally, not committed
+/binaries/
+
+# Derived binary artifacts from GKQ83216.bin (regenerable via tools/fv_parse.py)
+/extracted/
